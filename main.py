@@ -9,7 +9,7 @@ import os
 
 LABEL = (
     "WARNING: Says 'I'm five minutes away' while still in bed, then "
-    "completes its entire morning routine in four panicked minutes."
+    "crams its entire morning routine into four panicked minutes."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
