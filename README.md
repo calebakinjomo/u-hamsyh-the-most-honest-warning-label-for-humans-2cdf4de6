@@ -8,7 +8,7 @@ An entry for the [make.fun bounty "The Most Honest Warning Label for Humans"](ht
 
 ## The label
 
-> WARNING: Says 'I'm five minutes away' while still in bed, then completes its entire morning routine in four panicked minutes.
+> WARNING: Says 'I'm five minutes away' while still in bed, then crams its entire morning routine into four panicked minutes.
 
 ## How it works
 
